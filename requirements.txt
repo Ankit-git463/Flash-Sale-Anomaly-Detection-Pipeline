@@ -1,0 +1,4 @@
+kafka-python-ng>=2.2.2   # Python 3.12 compatible fork of kafka-python
+faker==24.3.0
+jsonschema==4.21.1
+lz4

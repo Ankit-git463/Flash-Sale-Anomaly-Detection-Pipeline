@@ -1,0 +1,1 @@
+docker exec -it aa2426b93acdf09ff4a4014591821fbcb403b599af16ba6da3d966c19272f67c kafka-console-consumer --bootstrap-server localhost:9092 --topic raw-logs --from-beginning
